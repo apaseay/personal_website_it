@@ -43,6 +43,7 @@ export default function Timeline() {
                   side={side}
                   date={`${formatDate(item.startDate)} – ${formatDate(item.endDate)}`}
                   company={item.company}
+                  position={item.position}
                   summary={item.summary}
                 />
               );

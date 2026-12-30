@@ -350,3 +350,44 @@ html {
 .cert-verification a:hover {
   color: #00ffff;
 }
+
+/* Job title, under the company name */
+.timeline-content .timeline-position {
+  font-weight: 600;
+  margin: -0.35rem 0 0.6rem;
+}
+
+/* =====================================================
+   TIMELINE ON PHONES — one full-width column, line on the left
+===================================================== */
+@media screen and (max-width: 768px) {
+  .timeline.is-centered .timeline-header {
+    align-self: flex-start;
+    justify-content: flex-start;
+  }
+
+  .timeline.is-centered .timeline-item:nth-of-type(n) {
+    width: auto;
+    align-self: stretch;
+    margin-left: 0.75em;
+    margin-right: 0;
+  }
+  .timeline.is-centered .timeline-item:nth-of-type(n)::before {
+    left: 0;
+    right: auto;
+  }
+  .timeline.is-centered .timeline-item:nth-of-type(n) .timeline-marker {
+    left: -0.35em;
+    right: auto;
+  }
+  .timeline.is-centered .timeline-item:nth-of-type(n) .timeline-content {
+    display: block;
+    flex: 1 1 0%;
+    min-width: 0;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 1em 0 0 1.25em;
+    text-align: left;
+  }
+}

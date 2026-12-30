@@ -1,7 +1,7 @@
 import React from "react";
 
 function TimelineItem(props) {
-  const { date, company, summary, icon, logo, color } = props;
+  const { date, company, position, summary, icon, logo, color } = props;
 
   return (
     <div className={`timeline-item ${color || "is-success"}`}>
@@ -17,6 +17,7 @@ function TimelineItem(props) {
       <div className="timeline-content">
         <p className="heading">{date}</p>
         <h1 className="title is-4">{company}</h1>
+        {position && <p className="timeline-position">{position}</p>}
 
         {Array.isArray(summary) ? (
           <ul className="timeline-summary">
