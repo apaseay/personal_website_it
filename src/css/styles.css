@@ -21,11 +21,18 @@ html {
  .has-bg-image {
   background-image: url('/images/hero.jpeg');
   background-repeat: no-repeat;
-  background-attachment: fixed;
   background-size: cover;
   background-position: center;
   min-height: 88vh;
   position: relative;
+ }
+ 
+ 
+ /* Fixed backgrounds are unreliable on iPhone and iPad, so only use one with a mouse. */
+ @media (hover: hover) and (pointer: fine) {
+  .has-bg-image {
+   background-attachment: fixed;
+  }
  }
  
  
