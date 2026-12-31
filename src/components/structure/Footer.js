@@ -14,7 +14,7 @@ function Footer() {
 
         {/* 2. Tagline */}
         <p style={{ fontSize: "0.95rem", maxWidth: "700px", margin: "0 auto 32px auto" }}>
-          Open to opportunities where I can contribute through IT infrastructure and systems engineering, automation, scripting and reliable operational support.
+          Focused on IT infrastructure and systems engineering, automation, scripting and reliable operational support.
         </p>
 
         {/* 3. Icons row — label stacked below each icon */}
@@ -64,7 +64,7 @@ function Footer() {
 
           {/* LinkedIn */}
           <a
-            href="https://linkedin.com/in/ayobamipase/"
+            href="https://linkedin.com/in/ayopase"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn profile"
