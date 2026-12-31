@@ -13,7 +13,7 @@ function Footer() {
         </p>
 
         {/* 2. Tagline */}
-        <p style={{ fontSize: "0.95rem", opacity: 0.9, maxWidth: "700px", margin: "0 auto 32px auto" }}>
+        <p style={{ fontSize: "0.95rem", maxWidth: "700px", margin: "0 auto 32px auto" }}>
           Open to opportunities where I can contribute through IT infrastructure and systems engineering, automation, scripting and reliable operational support.
         </p>
 
@@ -31,7 +31,6 @@ function Footer() {
           {/* Email */}
           <a
             href="mailto:ayo@apase1.com"
-            aria-label="Send email"
             style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px", textDecoration: "none" }}
           >
             {/* Envelope icon — white, matches GitHub/LinkedIn style */}

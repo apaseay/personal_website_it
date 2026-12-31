@@ -56,6 +56,16 @@ html {
  
  .has-bg-image .navbar-burger {
   color: #ffffff;
+  background: none;
+  border: 0;
+  padding: 0;
+ }
+ 
+ 
+ /* Bulma's negative column margins make the page wider than the screen */
+ .has-bg-image .hero-foot .columns {
+  margin-left: 0;
+  margin-right: 0;
  }
  
  
@@ -97,7 +107,6 @@ html {
   line-height: 1.9;
   font-size: 1.05rem !important;
   text-align: center;
-  opacity: 0.95;
  }
 
 
@@ -403,4 +412,24 @@ html {
     padding: 1em 0 0 1.25em;
     text-align: left;
   }
+}
+
+
+/* =====================================================
+   READABLE TEXT — at least 4.5:1 contrast
+===================================================== */
+.section .has-text-grey {
+  color: #666666 !important;
+}
+
+.section .skill-card p a {
+  text-decoration: underline;
+}
+
+.timeline-header .tag.is-success {
+  background-color: #15803d;
+}
+
+.timeline-header .tag.is-info {
+  background-color: #1a6fb0;
 }
