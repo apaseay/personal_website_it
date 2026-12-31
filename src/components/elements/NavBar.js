@@ -22,16 +22,24 @@ class NavBar extends React.Component {
             <a href="/" className="navbar-item title is-unselectable my-name">
               {Resume.basics.name}
             </a>
-            <span
-              className="navbar-burger burger"
+            <button
+              type="button"
+              className={
+                "navbar-burger burger " +
+                (this.state.showMenu ? "is-active" : "")
+              }
+              aria-label="Menu"
+              aria-expanded={this.state.showMenu}
+              aria-controls="main-menu"
               onClick={this.handleMenuClick}
             >
               <span></span>
               <span></span>
               <span></span>
-            </span>
+            </button>
           </div>
           <div
+            id="main-menu"
             className={
               "navbar-menu nav-menu " +
               (this.state.showMenu ? "is-active" : "")
