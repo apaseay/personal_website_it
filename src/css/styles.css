@@ -40,16 +40,22 @@ html {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.9);
+  background: rgba(0,0,0,0.7);
   pointer-events: none;
  }
  
  
  .has-bg-image .container,
  .has-bg-image .hero-body,
+ .has-bg-image .hero-foot,
  .has-bg-image .content {
   position: relative;
   z-index: 1;
+ }
+ 
+ 
+ .has-bg-image .navbar-burger {
+  color: #ffffff;
  }
  
  
