@@ -6,7 +6,7 @@
     "picture": "images/profile.jpg",
     "x_pictureFallback": "images/profile.jpg",
     "x_title": "Hi There! Thank you for visiting my Page",
-    "summary": "Enterprise IT is where complexity meets accountability, and that's where I thrive. I'm Ayo, an IT professional specializing in building and maintaining secure, scalable enterprise environments. From endpoint management with Microsoft Intune and Autopilot to identity and access control with Active Directory, I keep systems running reliably and people productive. Whether it's Linux, Windows, or macOS administration or device security, I get things done right and under pressure.",
+    "summary": "Enterprise IT is where complexity meets accountability, and that's where I thrive. I'm Ayo, an IT professional with 10+ years of experience, specializing in building and maintaining secure, scalable enterprise environments. From endpoint management with Microsoft Intune and Autopilot to identity and access control with Active Directory, I keep systems running reliably and people productive. Whether it's Linux, Windows, or macOS administration or device security, I get things done right and under pressure.",
     "location": {
       "country": "Ireland",
       "countryCode": "IE",
@@ -22,7 +22,7 @@
       {
         "network": "LinkedIn",
         "username": "Ayobami Pase",
-        "url": "https://linkedin.com/in/ayobamipase/",
+        "url": "https://linkedin.com/in/ayopase",
         "x_icon": "fab fa-2x fa-linkedin"
       },
       {
@@ -36,17 +36,19 @@
  "work": [
   {
     "company": "Groupon",
-    "position": "Systems Engineer / Technical Support Engineer – L3",
+    "position": "Technical Support Engineer | Cloud Infrastructure Engineer – L3",
     "startDate": "2023-06",
     "endDate": "Present",
     "summary": [
-      "Provided advanced L3 support across enterprise systems, identity services, and endpoint platforms including Windows, macOS, and Linux environments.",
-      "Administered and maintained Active Directory, managing user accounts, group policies, permissions, and identity lifecycle operations.",
-      "Managed enterprise endpoint provisioning, compliance, and security using Microsoft Intune and Windows Autopilot for Windows users, and Kandji for macOS device management and policy enforcement.",
-      "Administered Okta for identity and access management, including user provisioning, SSO configuration, MFA policy enforcement, and access lifecycle operations.",
+      "L3 escalation point for 1,500+ users across EMEA, North America, and APAC, managing incidents, requests, and problems in Jira Service Management.",
+      "Administered Active Directory, Microsoft Entra ID, and Google Workspace, managing user accounts, group policies, permissions, and identity lifecycle operations.",
+      "Managed provisioning, compliance, and security for 1,000+ devices, using Microsoft Intune and Windows Autopilot for Windows and Iru (formerly Kandji) for macOS.",
+      "Administered Okta for identity and access management, including user provisioning, SSO configuration, MFA policy enforcement, and Okta Workflows for onboarding and offboarding.",
+      "Worked with Cyber Security on SentinelOne endpoint alerts, investigating and isolating affected devices.",
+      "Coached L1 and L2 engineers through escalations and shared troubleshooting guides.",
       "Developed Bash and Python scripts to automate repetitive operational workflows and improve system reliability.",
       "Monitored system health, performance metrics, and alerts using Datadog and Azure Monitor.",
-      "Troubleshot critical user-reported issues across multiple platforms, applying root-cause diagnostics to reduce repeat incidents.",
+      "Investigated critical user-reported issues across multiple platforms, applying root-cause diagnostics to reduce repeat incidents.",
       "Documented operational runbooks, support processes, and infrastructure procedures to maintain accurate knowledge bases."
     ]
   },
@@ -54,7 +56,7 @@
     "company": "Concentrix (Meta)",
     "position": "Operations Specialist",
     "startDate": "2022-01",
-    "endDate": "2023-06",
+    "endDate": "2023-05",
     "summary": [
       "Managed multiple queues of technical support cases, prioritizing issues based on severity and user impact.",
       "Collaborated with Product Managers and QA teams to investigate internal tooling and platform issues.",
@@ -66,7 +68,7 @@
   },
   {
     "company": "CORETVNEWS",
-    "position": "Production Specialist & IT Support Technician",
+    "position": "Production Specialist & IT Technical Support Technician",
     "startDate": "2016-01",
     "endDate": "2020-01",
     "summary": [
@@ -161,7 +163,7 @@
     {
       "name": "Data Centre Operations",
       "x_icon": "fa-solid fa-database",
-      "x_description": "Data centre operations experience covering system availability, monitoring, and incident response."
+      "x_description": "Studied data centre operations in my Postgraduate Diploma in Cloud Technologies, including disaster recovery, storage, and compliance."
     },
     {
       "name": "Hybrid Cloud",
@@ -181,7 +183,7 @@
     {
       "name": "Monitoring & Observability",
       "x_icon": "fa-solid fa-chart-line",
-      "x_description": "Implemented dashboards, metrics, and alerts using Datadog and Azure Monitor, with basic system and service monitoring on Unix-like servers via Webmin."
+      "x_description": "Set up monitoring and alerts using Datadog and Azure Monitor, with basic system and service monitoring on Unix-like servers via Webmin."
     },
     {
       "name": "Cloud Platforms",
@@ -196,7 +198,7 @@
     {
       "name": "IT Service Management (ITSM)",
       "x_icon": "fa-solid fa-ticket",
-      "x_description": "Incident, service request, and problem management following ITIL-aligned workflows, including SLA tracking and end-user support processes."
+      "x_description": "Incident, service request, and problem management in Jira Service Management, following ITIL-aligned workflows, including SLA tracking and end-user support processes."
     },
     {
       "name": "Hardware & Peripheral Support",
