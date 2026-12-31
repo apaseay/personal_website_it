@@ -285,6 +285,63 @@
       "x_link_icon": "fa-solid fa-book-open"
     },
     {
+      "name": "Jira Helpdesk Bot",
+      "description": "An AI first responder for a Jira Service Management support queue, built with Claude Code. It reads each new ticket, then answers it, asks for missing details or routes it to the right team with a handover note. Safety checks around the AI include a security check that runs before the model, a kill switch and a full audit log. It made 1,099 decisions in a watch-only mode before it was allowed to reply to a real ticket.",
+      "highlights": [
+        "Python",
+        "Claude",
+        "Jira Service Management",
+        "FastAPI",
+        "SQLite",
+        "systemd",
+        "Ubuntu Server"
+      ],
+      "x_icons": [
+        "fa-brands fa-jira",
+        "fa-solid fa-robot"
+      ],
+      "url": "https://app.notion.com/p/Jira-Helpdesk-Bot-an-autonomous-tier-0-responder-for-Jira-Service-Management-3fcab79520c681acb36af7c86d4c5174",
+      "x_link_label": "View on Notion",
+      "x_link_icon": "fa-solid fa-book-open"
+    },
+    {
+      "name": "Helpdesk Bot UI",
+      "description": "The web dashboard for the Jira Helpdesk Bot. It shows whether the bot is healthy, what it decided on each ticket and where a person needs to step in. An operator can pause and resume the bot or test a ticket without replying to it, but nobody can take the bot live from the browser. Access tokens stay on the server.",
+      "highlights": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Vercel",
+        "FastAPI"
+      ],
+      "x_icons": [
+        "fa-solid fa-gauge-high",
+        "fa-solid fa-circle-pause"
+      ],
+      "url": "https://app.notion.com/p/Helpdesk-Bot-UI-an-operator-dashboard-that-can-watch-and-pause-the-bot-but-never-take-it-live-3fcab79520c681049036fe44c2df6f54",
+      "x_link_label": "View on Notion",
+      "x_link_icon": "fa-solid fa-book-open"
+    },
+    {
+      "name": "Device Owner Reconciler",
+      "description": "An internal IT automation, built at work, that helps a team recover laptops. It matches asset, device management and identity records by serial number, then produces a dashboard and a weekly list of laptops still assigned to people who have left. If a data source fails to load, it says so instead of showing a misleading zero.",
+      "highlights": [
+        "Python",
+        "Jira Assets",
+        "Kandji (Iru)",
+        "Okta API",
+        "GitHub Actions",
+        "Google Chat API"
+      ],
+      "x_icons": [
+        "fa-solid fa-laptop",
+        "fa-solid fa-arrows-rotate"
+      ],
+      "url": "https://app.notion.com/p/Device-Owner-Reconciler-a-weekly-reclaim-list-for-laptops-still-assigned-to-former-employees-3feab79520c681769574c311779b7f17",
+      "x_link_label": "View on Notion",
+      "x_link_icon": "fa-solid fa-book-open"
+    },
+    {
       "name": "Ansible Lab – Linux Server Automation",
       "description": "Automated a small-scale Linux server environment using Ansible and VMware Workstation. Deployed and linked-cloned Ubuntu servers within a NAT network, configured static IPs via Netplan, disabled cloud-init DHCP overrides, and ran playbooks to install and configure Apache and MariaDB across managed nodes.",
       "highlights": ["Ansible", "Ubuntu", "VMware", "Netplan", "Apache", "MariaDB"],

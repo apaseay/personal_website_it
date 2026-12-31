@@ -35,7 +35,7 @@ function Projects() {
       <div className="container">
         <h1 className="title">Projects</h1>
         <p className="has-text-grey is-size-6 mb-6">
-          <strong>The projects listed here are personal projects.</strong>
+          <strong>These are personal projects, plus one internal IT tool I built at work.</strong>
         </p>
         <div className="columns is-multiline">
           {Resume.projects.map((project, index) => (
