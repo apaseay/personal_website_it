@@ -18,56 +18,30 @@ html {
  /* =====================================================
    HERO / PROFILE (LOCKED – DO NOT SCALE)
  ===================================================== */
- .hero.has-bg-image {
-  background-color: #14121f;
+ .has-bg-image {
+  background-image: url('/images/hero.jpeg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 88vh;
   position: relative;
  }
  
  
- /* Artwork. Tall screens: face at the top, fading to dark behind the text below. */
+ /* Fixed backgrounds are unreliable on iPhone and iPad, so only use one with a mouse. */
+ @media (hover: hover) and (pointer: fine) {
+  .has-bg-image {
+   background-attachment: fixed;
+  }
+ }
+ 
+ 
  .has-bg-image::before {
   content: "";
   position: absolute;
-  top: 0;
-  right: 0;
-  width: 100%;
-  aspect-ratio: 2 / 3;
-  max-height: 100%;
-  background:
-    linear-gradient(to bottom, rgba(20,18,31,0.15) 0%, rgba(20,18,31,0.15) 42%, rgba(20,18,31,0.88) 58%, #14121f 90%),
-    url('/images/profile.jpg') top center / cover no-repeat;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
   pointer-events: none;
- }
- 
- 
- .hero.has-bg-image .hero-body {
-  align-items: flex-end;
-  /* the face ends about 80vw down; keep the text below it */
-  padding-top: calc(80vw - 3.25rem);
-  padding-bottom: 1rem;
- }
- 
- 
- /* Wide screens: artwork on the right, text on the left. */
- @media (min-aspect-ratio: 1/1) {
-  .has-bg-image::before {
-   width: min(50%, 66.7vh);
-   height: 100%;
-   aspect-ratio: auto;
-   background:
-     linear-gradient(to right, #14121f 0%, rgba(20,18,31,0) 35%),
-     linear-gradient(to bottom, rgba(20,18,31,0.15) 0%, rgba(20,18,31,0.15) 60%, rgba(20,18,31,0.9) 92%),
-     url('/images/profile.jpg') top center / cover no-repeat;
-  }
-  .hero.has-bg-image .hero-body {
-   align-items: center;
-   padding-top: 3rem;
-   padding-bottom: 3rem;
-  }
-  .has-bg-image .hero-body .title,
-  .has-bg-image .hero-body .subtitle {
-   max-width: 50%;
-  }
  }
  
  
@@ -461,7 +435,7 @@ html {
 }
 
 
-/* Smaller headline on phones, so it fits below the artwork */
+/* Smaller headline on phones, so the photo behind it can be seen */
 @media screen and (max-width: 768px) {
   .has-bg-image .hero-body .title {
     font-size: 1.35rem;
