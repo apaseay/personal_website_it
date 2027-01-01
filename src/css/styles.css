@@ -433,3 +433,16 @@ html {
 .timeline-header .tag.is-info {
   background-color: #1a6fb0;
 }
+
+
+/* Smaller headline on phones, so the photo behind it can be seen */
+@media screen and (max-width: 768px) {
+  .has-bg-image .hero-body .title {
+    font-size: 1.35rem;
+    line-height: 1.35;
+  }
+
+  .has-bg-image .hero-body .subtitle {
+    font-size: 1.05rem;
+  }
+}
